@@ -165,7 +165,7 @@ def resolve(video):
             else: c["e"] = min(c["e"], x["s"])
         if drop or c["e"] - c["s"] < .15: continue
         if "words" in c:                              # қатар / бір сөз
-            S = P["sub"]; hd = geo.head_span(c["s"], c["e"]); px = S.get("px", 76); hh = px * 1.25 * (1 if S["tur"] == "bir" else 2)
+            S = P["sub"]; hd = geo.head_span(c["s"], c["e"]); px = S.get("px", 76); hh = px * 1.25 * (1 if S["tur"] == "bir" or S.get("jol") == 1 else 2)
             y = c.get("y") or S.get("y") or clampy(max(hd[3] + M.GAP + hh / 2, 1050) if hd else 1250, hh)
             if c.get("scr"): y = 1480
             if hd and not c.get("scr") and y - hh / 2 < hd[3] - 10 and y + hh / 2 > hd[1] + 60: iss.append("фраза %d (%.1f с): субтитр бетке түседі, sub.y өзгерт" % (n + 1, c["s"]))
