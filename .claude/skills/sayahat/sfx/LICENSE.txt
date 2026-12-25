@@ -1,0 +1,6 @@
+boing.wav: "Boing" by Aeva, CC0, https://opengameart.org/content/boing
+tiyn.wav: "Coin Drop" by Vinrax, CC0, https://opengameart.org/content/coin-drop
+shegirtke.wav: "Crickets Ambient Noise - Loopable" by Wolfgang_, CC0, https://opengameart.org/content/crickets-ambient-noise-loopable
+shapalaq.wav: "Applause in a large hall or church" by eXpl0it3r, CC0, https://opengameart.org/content/applause-in-a-large-hall-or-church
+soqqy.wav: "Punch" by qubodup, CC0, https://opengameart.org/content/punch
+All were cut and converted. Other sounds are synthesized by scripts/sfx_jasa.py.

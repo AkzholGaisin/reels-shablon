@@ -1,0 +1,11 @@
+{
+ "aty": "neon",
+ "font": "mont",
+ "accent": "#E8FF1C",
+ "keypx": 92,
+ "ekran_fon": "#F4F0E8",
+ "dongelek": true,
+ "vinetka": 0.5,
+ "music": null,
+ "lufs": -14
+}

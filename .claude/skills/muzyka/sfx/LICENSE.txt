@@ -1,0 +1,2 @@
+vush1-3.wav, uzyn_vush.wav: cut and speed-changed from "Air Whoosh" by pyranostudios, CC0, https://opengameart.org/content/air-whoosh
+Other sounds are synthesized by scripts/muzyka.py.
